@@ -50,7 +50,6 @@ This MATLAB code performs a **toy simulation linking perovskite device parameter
 
 **Files**:
 - bpsk_simulation.m
-- scaps_results.csv
 - README.md
 
 
